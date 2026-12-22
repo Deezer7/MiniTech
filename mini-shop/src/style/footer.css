@@ -1,0 +1,41 @@
+footer{
+        font-size: medium;
+    
+
+    img{
+        width: 30px;
+        height: 30px;
+        
+    }
+    background-color:#111116 ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+
+
+    nav{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        a{
+            text-decoration: none;
+            color: var(--text-h);
+        }
+
+        a.active{
+            text-decoration: underline;
+            color: var(--accent);
+        }
+    
+        
+    }
+
+    .socialMedia{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}

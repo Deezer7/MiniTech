@@ -8,7 +8,7 @@ function ProductCard({product}){
             <h3 className="brand">{product.brand}</h3>
         </div>
         <div className="addictional-info">
-            <img src={product.image} alt="image" />
+            <img src={product.image} alt={product.name} />
             <p className="desc">{product.description}</p>
         </div>
             <h3 className="price">{product.price} €</h3>
