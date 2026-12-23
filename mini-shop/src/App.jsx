@@ -1,7 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import ProductList from "./components/product-list";
 import Header from "./components/header";
 import Footer from "./components/footer";
+import Catalog from "./pages/catalog";
+import Homepage from "./pages/home";
+import About from "./pages/about";
+import ScrollToTop from "./components/scroll-to-top";
 
 function App(){
 
@@ -9,12 +12,13 @@ function App(){
         
     <div>
         <BrowserRouter>
+            <ScrollToTop />
             <Header/>
             
             <Routes>
-                <Route path="/" element= {<h1>Home page</h1>}  />
-                <Route path="/catalog" element= {<ProductList/>}/>
-                <Route path="/about" element= {<h1>About page</h1>} />
+                <Route path="/" element= {<Homepage/>}  />
+                <Route path="/catalog" element= {<Catalog/>}/>
+                <Route path="/about" element={<About />} />
                 <Route path="/cart" element= {<h1>Cart Page</h1>} />
             </Routes>
             <Footer/>
