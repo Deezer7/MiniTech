@@ -1,6 +1,9 @@
-
+import { useContext } from "react"
+import { CartContext } from "../context/cart-context"
 
 function ProductCard({product}){
+    const { addToCart } = useContext(CartContext)
+
     return(
         <div className="card">
             <div className="head">
@@ -12,7 +15,11 @@ function ProductCard({product}){
             <p className="desc">{product.description}</p>
         </div>
             <h3 className="price">{product.price} €</h3>
-        
+
+            <div className="buts">
+                <button onClick={() => addToCart(product)}> + Add to cart</button>
+            </div>
+            
         </div>
     )
 }

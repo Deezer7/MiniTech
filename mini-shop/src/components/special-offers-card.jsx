@@ -1,11 +1,13 @@
+import { useContext } from "react";
 import specialOffers from "../data/special-offers";
+import { CartContext } from "../context/cart-context";
 
 function SpecialOffers({ type }){
 
     const pc = specialOffers.filter(item => (item.type === "pc")) 
     const bundle = specialOffers.filter(item => (item.type === "bundle"))
 
-
+    const { addToCart } = useContext(CartContext)
 
 
     return(
@@ -23,6 +25,7 @@ function SpecialOffers({ type }){
                         ))}</ul>
                         <h3 style={{textDecoration:"line-through"}}>{item.oldPrice}€</h3>
                         <h3 style={{color:"red"}}>{item.price}€ {item.discount}% Discount!</h3>
+                        <button onClick={() => addToCart(item)}> + Add to cart</button>
                         
 
                     </div>
@@ -43,6 +46,7 @@ function SpecialOffers({ type }){
                         ))}</ul>
                         <h3 style={{textDecoration:"line-through"}}>{item.oldPrice}€</h3>
                         <h3 style={{color:"red"}}>{item.price}€ {item.discount}% Discount!</h3>
+                        <button onClick={() => addToCart(item)}> + Add to cart</button>
                     </div>
                 ))}
             </div>
