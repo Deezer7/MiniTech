@@ -1,6 +1,7 @@
 import { useContext } from "react";
 import specialOffers from "../data/special-offers";
 import { CartContext } from "../context/cart-context";
+import { useNavigate } from "react-router-dom";
 
 function SpecialOffers({ type }){
 
@@ -8,6 +9,7 @@ function SpecialOffers({ type }){
     const bundle = specialOffers.filter(item => (item.type === "bundle"))
 
     const { addToCart } = useContext(CartContext)
+    const navigate = useNavigate()
 
 
     return(
@@ -23,9 +25,12 @@ function SpecialOffers({ type }){
                         <ul>{item.components.map((component, index) => (
                             <li key={index}>{component}</li>
                         ))}</ul>
-                        <h3 style={{textDecoration:"line-through"}}>{item.oldPrice}€</h3>
-                        <h3 style={{color:"red"}}>{item.price}€ {item.discount}% Discount!</h3>
+                        <p>
+                            <del>{item.oldPrice}€</del>
+                            <strong style={{color:"red"}}> {item.price}€!</strong> <strong>({item.discount}% off!)</strong>
+                        </p>
                         <button onClick={() => addToCart(item)}> + Add to cart</button>
+                        <button onClick={() => navigate(`/offer/${item.id}`)}>Discover more</button>
                         
 
                     </div>
@@ -44,9 +49,12 @@ function SpecialOffers({ type }){
                         <ul>{item.components.map((component, index) => (
                             <li key={index}> {component} </li>
                         ))}</ul>
-                        <h3 style={{textDecoration:"line-through"}}>{item.oldPrice}€</h3>
-                        <h3 style={{color:"red"}}>{item.price}€ {item.discount}% Discount!</h3>
+                        <p>
+                            <del>{item.oldPrice}€</del>
+                            <strong style={{color:"red"}}> {item.price}€!</strong> <strong>({item.discount}% off!)</strong>
+                        </p>
                         <button onClick={() => addToCart(item)}> + Add to cart</button>
+                        <button onClick={() => navigate(`/offer/${item.id}`)}>Discover more</button>
                     </div>
                 ))}
             </div>

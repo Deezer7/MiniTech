@@ -1,9 +1,10 @@
 import { useContext } from "react"
 import { CartContext } from "../context/cart-context"
+import { useNavigate } from "react-router-dom"
 
 function ProductCard({product}){
     const { addToCart } = useContext(CartContext)
-
+    const navigate = useNavigate()
     return(
         <div className="card">
             <div className="head">
@@ -18,6 +19,7 @@ function ProductCard({product}){
 
             <div className="buts">
                 <button onClick={() => addToCart(product)}> + Add to cart</button>
+                <button onClick={() => navigate(`/product/${product.id}`) }>Discover more</button>
             </div>
             
         </div>
