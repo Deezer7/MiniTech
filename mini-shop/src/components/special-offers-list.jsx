@@ -4,7 +4,7 @@ function OffersList(){
     return(
         <div>
             <h2>Our gaming PCs</h2>
-            <SpecialOffers type="pc"/>
+            <SpecialOffers type="pc"  />
             <h2>Our special bundles</h2>
             <SpecialOffers type="bundle"/>
         

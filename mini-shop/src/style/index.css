@@ -5,7 +5,7 @@
   --border: #292936;;
   --card-bg: #15151D;
   --bg-secundary: #22222D;
-  --accent: #8B5CF6;
+  --accent: #6F4BC1;
   --accent-bg: rgba(170, 59, 255, 0.1);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
@@ -33,12 +33,12 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
+    --text: #f2e6e6;
     --text-h: #f3f4f6;
     --bg: #16171d;
     --border: #2e303a;
     --code-bg: #1f2028;
-    --accent: #c084fc;
+    --accent: #7956C8;
     --accent-bg: rgba(192, 132, 252, 0.15);
     --accent-border: rgba(192, 132, 252, 0.5);
     --social-bg: rgba(47, 48, 58, 0.5);
@@ -75,7 +75,7 @@ h1 {
   }
 }
 h2 {
-  font-size: 24px;
+  font-size: 34px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
@@ -85,7 +85,12 @@ h2 {
 }
 p {
   margin: 0;
+  font-size: 16px;
 }
+h3{
+  font-size: 20px;
+}
+
 
 code,
 .counter {
@@ -100,4 +105,85 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.addToCart,
+.discoverMore {
+  
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin-top: 8px;
+  padding: 10px 12px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  transition: all 0.3s ease;
+ 
+}
+
+.addToCart{
+  background-color: var(--accent);
+  border: 3 px solid var(--accent-bg);
+  border-radius: 5px;
+  
+}
+
+.addToCart:hover{
+  filter: brightness(85%);
+  transform: scale(1.02);
+}
+
+.addToCart.added{
+  background-color: #2e8b57;
+}
+
+.discoverMore{
+  border-radius: 5px;
+  border: none;
+
+}
+
+.discoverMore:hover{
+   filter: brightness(85%);
+  transform: scale(1.02);
+  
+}
+@keyframes addedPulse {
+
+    0%{
+      transform:scale(1.0);
+      transform: translateY(0);
+      
+    }
+
+    33%{
+      transform:scale(1.04);
+      transform: translateY(-2px);
+      
+    }
+
+    66%{
+      transform:scale(1.04);
+      transform: translateY(2px);
+      
+    }
+
+    100%{
+      transform:scale(1.0);
+      transform: translateY(0);
+      
+    }
+    
+  }
+
+.added{
+  animation: addedPulse 0.65s ease;
+  transition:al;
+}
+
+.added:hover{
+  filter: brightness(100%);
+  transform: scale(1);
 }

@@ -1,8 +1,21 @@
+import redStormPcImage from "../assets/red-storm-pc.webp";
+import shadowProPcImage from "../assets/shadow-pro-pc.webp";
+import whitePhoenixPcImage from "../assets/white-phoenix-pc.webp";
+import amdStarterBundleImage from "../assets/bundle-amd-starter.webp";
+import amdPerformanceBundleImage from "../assets/bundle-amd-performance.webp";
+import intelGamingBundleImage from "../assets/bundle-intel-gaming.webp";
+import amdNextGenBundleImage from "../assets/bundle-amd-nextgen.webp";
+import intelPerformanceBundleImage from "../assets/bundle-intel-performance.webp";
+import ultimateAmdBundleImage from "../assets/bundle-ultimate-amd.webp";
+import storageBundleImage from "../assets/bundle-storage.webp";
+import coolingBundleImage from "../assets/bundle-cooling.webp";
+import essentialsBundleImage from "../assets/bundle-essentials.webp";
+
 const specialOffers = [
     {
         id: 1,
         type: "pc",
-        name: "Red Storm Gaming PC",
+        name: "Orange Flame Gaming PC",
         description: "Powerful gaming PC for high-performance gaming.",
         components: [
             "AMD Ryzen 7 5700X",
@@ -14,13 +27,13 @@ const specialOffers = [
         oldPrice: 1499,
         price: 1299,
         discount: 13,
-        image: "/images/red-storm-pc.png"
+        image: redStormPcImage
     },
 
     {
         id: 2,
         type: "pc",
-        name: "Shadow Pro Gaming PC",
+        name: "Shadow Dark Pro Gaming PC",
         description: "High-end gaming performance with modern components.",
         components: [
             "AMD Ryzen 7 7800X3D",
@@ -32,7 +45,7 @@ const specialOffers = [
         oldPrice: 2199,
         price: 1949,
         discount: 11,
-        image: "/images/shadow-pro-pc.png"
+        image: shadowProPcImage
     },
 
     {
@@ -50,7 +63,7 @@ const specialOffers = [
         oldPrice: 1599,
         price: 1399,
         discount: 13,
-        image: "/images/white-phoenix-pc.png"
+        image: whitePhoenixPcImage
     },
 
     
@@ -68,14 +81,14 @@ const specialOffers = [
         oldPrice: 329,
         price: 279,
         discount: 15,
-        image: "/images/amd-starter.png"
+        image: amdStarterBundleImage
     },
 
     {
         id: 5,
         type: "bundle",
         name: "AMD Performance Bundle",
-        description: "Excellent balance between price and performance.",
+        description: "Balance between price and performance.",
         components: [
             "AMD Ryzen 7 5700X",
             "B550 Motherboard",
@@ -84,7 +97,7 @@ const specialOffers = [
         oldPrice: 449,
         price: 389,
         discount: 13,
-        image: "/images/amd-performance.png"
+        image: amdPerformanceBundleImage
     },
 
     {
@@ -100,14 +113,14 @@ const specialOffers = [
         oldPrice: 499,
         price: 439,
         discount: 12,
-        image: "/images/intel-gaming.png"
+        image: intelGamingBundleImage
     },
 
     {
         id: 7,
         type: "bundle",
         name: "AMD Next Gen Bundle",
-        description: "Modern AM5 platform with upgrade potential.",
+        description: "Modern AM5 platform with excellent upgrade potential.",
         components: [
             "AMD Ryzen 5 7600",
             "B650 Motherboard",
@@ -116,7 +129,7 @@ const specialOffers = [
         oldPrice: 579,
         price: 519,
         discount: 10,
-        image: "/images/amd-nextgen.png"
+        image: amdNextGenBundleImage
     },
 
     {
@@ -132,7 +145,7 @@ const specialOffers = [
         oldPrice: 699,
         price: 619,
         discount: 11,
-        image: "/images/intel-performance.png"
+        image: intelPerformanceBundleImage
     },
 
     {
@@ -148,7 +161,7 @@ const specialOffers = [
         oldPrice: 799,
         price: 729,
         discount: 9,
-        image: "/images/ultimate-amd.png"
+        image: ultimateAmdBundleImage
     },
 
     {
@@ -163,14 +176,14 @@ const specialOffers = [
         oldPrice: 229,
         price: 189,
         discount: 17,
-        image: "/images/storage-pack.png"
+        image: storageBundleImage
     },
 
     {
         id: 11,
         type: "bundle",
         name: "Cooling Upgrade Pack",
-        description: "Improve airflow and keep your system cool.",
+        description: "Improve airflow and keep your system cool. Crucial to improve your perfomance",
         components: [
             "360mm AIO Liquid Cooler",
             "3x 120mm ARGB Fans"
@@ -178,14 +191,14 @@ const specialOffers = [
         oldPrice: 179,
         price: 149,
         discount: 17,
-        image: "/images/cooling-pack.png"
+        image: coolingBundleImage
     },
 
     {
         id: 12,
         type: "bundle",
         name: "Gaming Essentials Pack",
-        description: "Essential upgrades for a better gaming experience.",
+        description: "Essential upgrades for a better experience.",
         components: [
             "32GB DDR4 RAM",
             "1TB NVMe SSD",
@@ -194,7 +207,7 @@ const specialOffers = [
         oldPrice: 249,
         price: 219,
         discount: 12,
-        image: "/images/essentials-pack.png"
+        image: essentialsBundleImage
     }
 ];
 

@@ -11,7 +11,7 @@ export default function Cart() {
     const total = cart.reduce((sum, product) => sum + product.price * product.quantity, 0);
 
     return (
-        <main>
+        <div>
             <h1>Shopping cart</h1>
 
             {cart.length === 0 ? (
@@ -19,13 +19,13 @@ export default function Cart() {
             ) : (
                 <>
                     <CartList />
-                    <section>
+                    <div>
                         <p>Items: {itemCount}</p>
                         <p>Total: {formatPrice(total)}</p>
-                    </section>
+                    </div>
                 </>
             )}
-        </main>
+        </div>
     );
 }
 

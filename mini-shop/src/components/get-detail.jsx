@@ -1,17 +1,24 @@
 import { Navigate, useParams } from "react-router-dom";
 import products from "../data/products";
-import { useContext } from "react";
+import { useContext, useState } from "react";
 import { CartContext } from "../context/cart-context";
 
 function GetDetails() {
     const { id } = useParams();
     const {addToCart} = useContext(CartContext)
+    const [added, setAdded] = useState(false)
     const product = products.find(
         item => item.id === Number(id)
     );
 
     if (!product) {
         return <Navigate to="*" replace />;
+    }
+
+    const handleAdding = (item) => {
+        addToCart(item)
+        setAdded(true)
+        setTimeout(() => setAdded(false), 1800)
     }
 
     return (
@@ -26,7 +33,9 @@ function GetDetails() {
             ))}
             </ul>
             <h3>{product.price}€</h3>
-            <button onClick={() => addToCart(product) } >Add to cart for {product.price}€ </button>
+            <button className={`addToCart ${added ? "added" : ""}`} onClick={() => handleAdding(product)}>
+                {added ? "✓ Added successfully!" : `Add to cart for ${product.price}€`}
+            </button>
 
         </div>
     );

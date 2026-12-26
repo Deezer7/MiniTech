@@ -1,21 +1,30 @@
 import hero from "../assets/hero.jpeg"
 import OffersList from "../components/special-offers-list"
 import { NavLink } from "react-router-dom"
+import "../style/homepage.css"
 
 function Homepage(){
     return(
-        <div>
+        <div className="homepage">
             <h1>MiniTech – Your PC components, straight to your desktop</h1>
+            <div className="catalog-cta">
+                <p>Ready to upgrade your setup?</p>
+                <NavLink to="/catalog" className="catalog-cta-link">
+                    Discover the catalog <span aria-hidden="true">→</span>
+                </NavLink>
+            </div>
             <div className="special">
-                <h2>Discover our special offers</h2>
-                <img style={{width:"75%", height:"auto", display:"block", borderRadius:"15px", boxShadow:" 0 4px 16px purple"}} src={hero} alt="hero" />
+                
+                
+                <h1>Discover our special offers</h1>
                 
             </div>
+
             <div className="offers">
                 <OffersList/>
             </div>
 
-            Discover our <NavLink to= "/catalog ">Catalog</NavLink>
+            
 
         </div>
     )
