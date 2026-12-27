@@ -7,11 +7,12 @@
     .pc{
         box-sizing: border-box;
         width: 27%;
-        max-height:min-content;
+        display: flex;
+        flex-direction: column;
         border: 1px solid var(--accent);
         background-color: var(--surface );
         border-radius: 5px;
-        padding: 15px;
+        padding: 15px 15px 10px;
         
 
         img{
@@ -24,6 +25,11 @@
     }
 }
 
+.pc .buts{
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
 .bundleCard{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -32,12 +38,12 @@
 
     .bundle{
         box-sizing: border-box;
-        
-        height:inherit;
+        display: flex;
+        flex-direction: column;
         border: 1px solid var(--accent);
         background-color: var(--surface );
         border-radius: 5px;
-        padding: 15px;
+        padding: 15px 15px 10px;
 
         img{
             width: 100%;
@@ -47,6 +53,14 @@
             border-radius: 7px;
         }
     }
+}
+
+.bundle .addToCart{
+    margin-top: auto;
+}
+
+.bundle .discoverMore{
+    margin-bottom: 0;
 }
 
 .homepage {

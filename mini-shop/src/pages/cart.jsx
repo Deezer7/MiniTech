@@ -1,6 +1,8 @@
 import { useContext } from "react";
 import CartList from "../components/cart-list";
 import { CartContext } from "../context/cart-context";
+import "../style/cart.css"
+import { NavLink } from "react-router-dom"
 
 const formatPrice = (price) =>
     new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR" }).format(price);
@@ -11,11 +13,11 @@ export default function Cart() {
     const total = cart.reduce((sum, product) => sum + product.price * product.quantity, 0);
 
     return (
-        <div>
+        <div className="cart">
             <h1>Shopping cart</h1>
 
             {cart.length === 0 ? (
-                <p>Your cart is empty.</p>
+                <p className="empty">Your cart is empty. Add something from our <NavLink to="/catalog">catalog</NavLink>! </p>
             ) : (
                 <>
                     <CartList />

@@ -1,0 +1,30 @@
+.cart{
+    margin-left: 40px;
+    margin-bottom: 60px;
+    li {
+        border-bottom: 1px solid gray;
+        width: 50%;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+
+    }
+}
+
+.empty{
+    margin-bottom: 450px;
+}
+
+.butts{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+    button{
+        border-radius: 15px;
+        width: 50px;
+        height: 25px;
+        min-width: max-content;
+        border: 1px solid gray;
+    }
+
+}

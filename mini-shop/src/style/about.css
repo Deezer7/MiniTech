@@ -1,0 +1,48 @@
+.aLittleAbout{
+    border-bottom: 1px solid var(--accent);
+    
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 100px;
+
+    h1{
+        color: var(--accent);
+    }
+}
+
+p{
+    font-size: large;
+}
+
+.whyAreWeHere{
+    margin: 0 auto;
+    width: 60%;
+    border-bottom: 1px solid var(--accent);
+    margin-bottom: 100px;
+    h2{
+        color: var(--accent);
+    }
+
+    .why{
+        color: gray;
+    }
+    
+}
+
+.rules{
+    margin: 0 auto;
+    width: 60%;
+    margin-bottom: 120px;
+    border-bottom: 1px solid var(--accent);
+    
+    h2{
+        color: var(--accent);
+    }
+
+    
+
+    .goldenRules{
+        color: gray;
+    }
+}
+
