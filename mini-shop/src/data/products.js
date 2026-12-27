@@ -1,3 +1,27 @@
+import ryzen57600Image from "../assets/ryzen-5-7600.jpg";
+import ryzen77800x3dImage from "../assets/ryzen-7-7800x3d.jpg";
+import ryzen99950xImage from "../assets/ryzen-9-9950x.jpg";
+import coreUltra7265kImage from "../assets/core-ultra-7-265k.jpg";
+import rtx5060VentusImage from "../assets/rtx-5060-ventus-2x.jpg";
+import rtx5070PrimeImage from "../assets/rtx-5070-prime.jpg";
+import rtx5080GamingOcImage from "../assets/rtx-5080-gaming-oc.jpg";
+import rx9070XtPulseImage from "../assets/rx-9070-xt-pulse.jpg";
+import msiProB650SImage from "../assets/msi-pro-b650-s-wifi.png";
+import asusTufB850PlusImage from "../assets/asus-tuf-b850-plus-wifi.jpg";
+import msiMagZ890Image from "../assets/msi-mag-z890-tomahawk.jpg";
+import corsairVengeanceDdr5Image from "../assets/corsair-vengeance-ddr5-5600.jpg";
+import kingstonFuryDdr5Image from "../assets/kingston-fury-beast-ddr5-6000.webp";
+import gskillTridentZ5NeoImage from "../assets/gskill-trident-z5-neo-rgb-64gb.jpg";
+import samsung990EvoPlusImage from "../assets/samsung-990-evo-plus-1tb.webp";
+import wdBlackSn850xImage from "../assets/wd-black-sn850x-2tb.jpg";
+import kingstonKc3000Image from "../assets/kingston-kc3000-1tb.webp";
+import crucialP3PlusImage from "../assets/crucial-p3-plus-2tb.webp";
+import corsairRm650eImage from "../assets/corsair-rm650e-650w.jpg";
+import beQuietPurePower12mImage from "../assets/bequiet-pure-power-12m-850w.jpg";
+import msiMpgA1000gImage from "../assets/msi-mpg-a1000g-pcie5.jpg";
+import deepcoolAk400Image from "../assets/deepcool-ak400.jpg";
+import thermalrightPeerlessAssassinImage from "../assets/thermalright-peerless-assassin-120-se.png";
+import arcticLiquidFreezerIIIImage from "../assets/arctic-liquid-freezer-iii-360.avif";
 
 const products = [
 
@@ -7,7 +31,7 @@ const products = [
     brand: "AMD",
     category: "cpu",
     price: 189.99,
-    image: "/images/ryzen-5-7600.jpg",
+    image: ryzen57600Image,
     description: "Efficient 6-core processor for gaming and everyday performance.",
     specifications: {
       cores: 6,
@@ -25,7 +49,7 @@ const products = [
     brand: "AMD",
     category: "cpu",
     price: 369.99,
-    image: "/images/ryzen-7-7800x3d.jpg",
+    image: ryzen77800x3dImage,
     description: "High-performance gaming processor with 3D V-Cache technology.",
     specifications: {
       cores: 8,
@@ -43,7 +67,7 @@ const products = [
     brand: "AMD",
     category: "cpu",
     price: 579.99,
-    image: "/images/ryzen-9-9950x.jpg",
+    image: ryzen99950xImage,
     description: "Powerful 16-core processor for demanding workloads and content creation.",
     specifications: {
       cores: 16,
@@ -61,7 +85,7 @@ const products = [
     brand: "Intel",
     category: "cpu",
     price: 329.99,
-    image: "/images/core-ultra-7-265k.jpg",
+    image: coreUltra7265kImage,
     description: "Modern desktop processor designed for gaming and productivity.",
     specifications: {
       cores: 20,
@@ -81,7 +105,7 @@ const products = [
     brand: "MSI",
     category: "gpu",
     price: 319.99,
-    image: "/images/rtx-5060.jpg",
+    image: rtx5060VentusImage,
     description: "Compact graphics card for modern 1080p gaming.",
     specifications: {
       vram: "8 GB",
@@ -97,7 +121,7 @@ const products = [
     brand: "ASUS",
     category: "gpu",
     price: 629.99,
-    image: "/images/rtx-5070.jpg",
+    image: rtx5070PrimeImage,
     description: "High-performance graphics card for demanding gaming.",
     specifications: {
       vram: "12 GB",
@@ -113,7 +137,7 @@ const products = [
     brand: "Gigabyte",
     category: "gpu",
     price: 1199.99,
-    image: "/images/rtx-5080.jpg",
+    image: rtx5080GamingOcImage,
     description: "Premium graphics card for high-end gaming and creative workloads.",
     specifications: {
       vram: "16 GB",
@@ -129,7 +153,7 @@ const products = [
     brand: "Sapphire",
     category: "gpu",
     price: 699.99,
-    image: "/images/rx-9070-xt.jpg",
+    image: rx9070XtPulseImage,
     description: "Powerful Radeon graphics card with 16 GB of video memory.",
     specifications: {
       vram: "16 GB",
@@ -147,7 +171,7 @@ const products = [
     brand: "MSI",
     category: "motherboards",
     price: 149.99,
-    image: "/images/msi-b650-s.jpg",
+    image: msiProB650SImage,
     description: "Reliable AM5 motherboard for modern Ryzen cpu.",
     specifications: {
       socket: "AM5",
@@ -164,7 +188,7 @@ const products = [
     brand: "ASUS",
     category: "motherboards",
     price: 219.99,
-    image: "/images/asus-b850.jpg",
+    image: asusTufB850PlusImage,
     description: "Feature-rich motherboard for AMD Ryzen AM5 systems.",
     specifications: {
       socket: "AM5",
@@ -181,7 +205,7 @@ const products = [
     brand: "MSI",
     category: "motherboards",
     price: 289.99,
-    image: "/images/msi-z890.jpg",
+    image: msiMagZ890Image,
     description: "Premium motherboard for Intel Core Ultra desktop cpu.",
     specifications: {
       socket: "LGA1851",
@@ -200,7 +224,7 @@ const products = [
     brand: "Corsair",
     category: "memory",
     price: 99.99,
-    image: "/images/corsair-vengeance.jpg",
+    image: corsairVengeanceDdr5Image,
     description: "Reliable DDR5 memory kit for modern desktop systems.",
     specifications: {
       capacity: "32 GB",
@@ -216,7 +240,7 @@ const products = [
     brand: "Kingston",
     category: "memory",
     price: 119.99,
-    image: "/images/kingston-fury.jpg",
+    image: kingstonFuryDdr5Image,
     description: "Fast DDR5 memory kit designed for gaming systems.",
     specifications: {
       capacity: "32 GB",
@@ -232,7 +256,7 @@ const products = [
     brand: "G.Skill",
     category: "memory",
     price: 229.99,
-    image: "/images/gskill-trident.jpg",
+    image: gskillTridentZ5NeoImage,
     description: "High-capacity DDR5 memory kit with RGB lighting.",
     specifications: {
       capacity: "64 GB",
@@ -250,7 +274,7 @@ const products = [
     brand: "Samsung",
     category: "storage",
     price: 109.99,
-    image: "/images/samsung-990-evo.jpg",
+    image: samsung990EvoPlusImage,
     description: "Fast NVMe SSD for everyday computing and gaming.",
     specifications: {
       capacity: "1 TB",
@@ -266,7 +290,7 @@ const products = [
     brand: "Western Digital",
     category: "storage",
     price: 169.99,
-    image: "/images/wd-sn850x.jpg",
+    image: wdBlackSn850xImage,
     description: "High-performance NVMe SSD for gaming and professional workloads.",
     specifications: {
       capacity: "2 TB",
@@ -282,7 +306,7 @@ const products = [
     brand: "Kingston",
     category: "storage",
     price: 99.99,
-    image: "/images/kingston-kc3000.jpg",
+    image: kingstonKc3000Image,
     description: "High-speed PCIe 4.0 storage for demanding desktop systems.",
     specifications: {
       capacity: "1 TB",
@@ -298,7 +322,7 @@ const products = [
     brand: "Crucial",
     category: "storage",
     price: 119.99,
-    image: "/images/crucial-p3-plus.jpg",
+    image: crucialP3PlusImage,
     description: "Affordable high-capacity NVMe storage solution.",
     specifications: {
       capacity: "2 TB",
@@ -316,7 +340,7 @@ const products = [
     brand: "Corsair",
     category: "psu",
     price: 99.99,
-    image: "/images/corsair-rm650e.jpg",
+    image: corsairRm650eImage,
     description: "Efficient modular power supply for modern PC builds.",
     specifications: {
       wattage: "650W",
@@ -332,7 +356,7 @@ const products = [
     brand: "be quiet!",
     category: "psu",
     price: 139.99,
-    image: "/images/bequiet-850w.jpg",
+    image: beQuietPurePower12mImage,
     description: "Quiet and efficient power supply with modern connectivity.",
     specifications: {
       wattage: "850W",
@@ -348,7 +372,7 @@ const products = [
     brand: "MSI",
     category: "psu",
     price: 179.99,
-    image: "/images/msi-a1000g.jpg",
+    image: msiMpgA1000gImage,
     description: "High-power modular PSU for demanding gaming systems.",
     specifications: {
       wattage: "1000W",
@@ -366,7 +390,7 @@ const products = [
     brand: "DeepCool",
     category: "cooling",
     price: 34.99,
-    image: "/images/deepcool-ak400.jpg",
+    image: deepcoolAk400Image,
     description: "Compact tower air cooler with a 120mm fan.",
     specifications: {
       type: "Air Cooler",
@@ -382,7 +406,7 @@ const products = [
     brand: "Thermalright",
     category: "cooling",
     price: 39.99,
-    image: "/images/thermalright-peerless.jpg",
+    image: thermalrightPeerlessAssassinImage,
     description: "Dual-tower air cooler with two 120mm fans.",
     specifications: {
       type: "Air Cooler",
@@ -398,7 +422,7 @@ const products = [
     brand: "Arctic",
     category: "cooling",
     price: 99.99,
-    image: "/images/arctic-liquid-freezer.jpg",
+    image: arcticLiquidFreezerIIIImage,
     description: "High-performance 360mm all-in-one liquid cooling system.",
     specifications: {
       type: "Liquid Cooler",

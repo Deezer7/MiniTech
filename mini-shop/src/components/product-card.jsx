@@ -15,7 +15,7 @@ function ProductCard({product}){
     return(
         <div className="card">
             <div className="head">
-            <h3>{product.name}</h3>
+            <h2>{product.name}</h2>
             <h3 className="brand">{product.brand}</h3>
         </div>
         <div className="addictional-info">

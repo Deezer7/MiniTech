@@ -13,7 +13,7 @@ import essentialsBundleImage from "../assets/bundle-essentials.webp";
 
 const specialOffers = [
     {
-        id: 1,
+        id: 25,
         type: "pc",
         name: "Orange Flame Gaming PC",
         description: "Powerful gaming PC for high-performance gaming.",
@@ -31,7 +31,7 @@ const specialOffers = [
     },
 
     {
-        id: 2,
+        id: 26,
         type: "pc",
         name: "Shadow Dark Pro Gaming PC",
         description: "High-end gaming performance with modern components.",
@@ -49,10 +49,10 @@ const specialOffers = [
     },
 
     {
-        id: 3,
+        id: 27,
         type: "pc",
         name: "White Phoenix Gaming PC",
-        description: "Stylish white PC for gaming and productivity.",
+        description: "Stylish white PC for gaming and demanding workload.",
         components: [
             "AMD Ryzen 5 7600",
             "AMD Radeon RX 7700 XT",
@@ -69,7 +69,7 @@ const specialOffers = [
     
 
     {
-        id: 4,
+        id: 28,
         type: "bundle",
         name: "AMD Starter Bundle",
         description: "A great starting point for a budget gaming PC.",
@@ -85,7 +85,7 @@ const specialOffers = [
     },
 
     {
-        id: 5,
+        id: 29,
         type: "bundle",
         name: "AMD Performance Bundle",
         description: "Balance between price and performance.",
@@ -101,7 +101,7 @@ const specialOffers = [
     },
 
     {
-        id: 6,
+        id: 30,
         type: "bundle",
         name: "Intel Gaming Bundle",
         description: "A solid platform for modern gaming.",
@@ -117,7 +117,7 @@ const specialOffers = [
     },
 
     {
-        id: 7,
+        id: 31,
         type: "bundle",
         name: "AMD Next Gen Bundle",
         description: "Modern AM5 platform with excellent upgrade potential.",
@@ -133,7 +133,7 @@ const specialOffers = [
     },
 
     {
-        id: 8,
+        id: 32,
         type: "bundle",
         name: "Intel Performance Bundle",
         description: "Powerful combination for gaming and multitasking.",
@@ -149,7 +149,7 @@ const specialOffers = [
     },
 
     {
-        id: 9,
+        id: 33,
         type: "bundle",
         name: "Ultimate AMD Bundle",
         description: "High-performance components for demanding users.",
@@ -165,7 +165,7 @@ const specialOffers = [
     },
 
     {
-        id: 10,
+        id: 34,
         type: "bundle",
         name: "Storage Upgrade Pack",
         description: "Give your PC more space and faster loading times.",
@@ -180,7 +180,7 @@ const specialOffers = [
     },
 
     {
-        id: 11,
+        id: 35,
         type: "bundle",
         name: "Cooling Upgrade Pack",
         description: "Improve airflow and keep your system cool. Crucial to improve your perfomance",
@@ -195,7 +195,7 @@ const specialOffers = [
     },
 
     {
-        id: 12,
+        id: 36,
         type: "bundle",
         name: "Gaming Essentials Pack",
         description: "Essential upgrades for a better experience.",
