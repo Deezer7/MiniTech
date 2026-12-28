@@ -55,3 +55,22 @@
     padding-bottom: 50px;
 }
 
+@media (max-width: 720px) {
+    .similar {
+        margin-left: 16px;
+    }
+
+    .similarProducts {
+        gap: 12px;
+
+        img {
+            height: 150px;
+        }
+
+        .similarCard {
+            min-width: 220px;
+            padding: 10px;
+        }
+    }
+}
+
