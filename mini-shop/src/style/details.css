@@ -41,11 +41,11 @@
     }
 
     .similarCard{
-        min-width: 400px;
+        min-width: 300px;
         box-sizing: border-box;
         display: flex;
         flex-direction: column;
-        justify-content: space-evenly;
+        justify-content: space-around;
         border: 1px solid gray;
         background-color: var(--surface );
         border-radius: 5px;
@@ -54,3 +54,4 @@
 
     padding-bottom: 50px;
 }
+

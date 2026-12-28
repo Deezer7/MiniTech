@@ -7,7 +7,7 @@ function Header(){
     return(
         <header>
             <div className="logo" onClick={() => navigate("/")}>
-                <img style={{width:"200px", height:"60px", objectFit:"contain"}}  src={logo} alt="logo"/>
+                <img className="header-logo" src={logo} alt="logo"/>
                 
             </div>
             <nav className="nav">

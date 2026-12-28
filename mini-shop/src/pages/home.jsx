@@ -1,4 +1,4 @@
-import hero from "../assets/hero.jpeg"
+
 import OffersList from "../components/special-offers-list"
 import { NavLink } from "react-router-dom"
 import "../style/homepage.css"

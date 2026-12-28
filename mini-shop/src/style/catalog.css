@@ -76,3 +76,21 @@
 
 }
 
+@media (max-width:720px){
+    .cpu, .gpu, .storage{
+        grid-template-columns: 1fr;
+    }
+
+    .mother, .memory, .cooling, .psu{
+        grid-template-columns: 1fr;
+    }
+
+    .filterButs{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+
+        button{
+             width: 100%;
+        }
+    }
+}

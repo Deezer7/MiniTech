@@ -172,4 +172,20 @@
     .catalog-cta {
         margin: 40px 0 56px;
     }
+
+    .bundleCard{
+        grid-template-columns: 1fr;
+        
+    }
+
+    .pcCard{
+        flex-direction: column;
+        .pc{
+            width: 75%;
+            margin: 0 auto;
+        }
+
+        
+    }
 }
+
