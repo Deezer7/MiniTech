@@ -1,6 +1,6 @@
-import Footer from "../components/footer";
+
 import GetDetails from "../components/get-detail";
-import Header from "../components/header";
+import "../style/details.css"
 
 export default function ProductDetails(){
     return(

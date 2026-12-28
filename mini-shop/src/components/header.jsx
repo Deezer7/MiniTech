@@ -1,11 +1,12 @@
 import logo from "../assets/logo.png"
-import {NavLink} from "react-router-dom"
+import {NavLink, useNavigate} from "react-router-dom"
 import "../style/header.css"
 
 function Header(){
+    const navigate = useNavigate()
     return(
         <header>
-            <div className="logo">
+            <div className="logo" onClick={() => navigate("/")}>
                 <img style={{width:"200px", height:"60px", objectFit:"contain"}}  src={logo} alt="logo"/>
                 
             </div>

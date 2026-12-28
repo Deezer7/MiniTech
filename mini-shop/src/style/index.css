@@ -56,6 +56,12 @@ body {
 
 }
 
+button,
+.logo,
+.similarCard {
+  cursor: pointer;
+}
+
 
 
 h1,
